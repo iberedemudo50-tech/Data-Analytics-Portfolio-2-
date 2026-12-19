@@ -1,0 +1,24 @@
+NovaMed Solutions — Pharmaceutical Sales Performance Analysis
+Executive Summary
+This Power BI analysis evaluates NovaMed Solutions’ pharmaceutical sales performance across revenue, profitability, units sold, customers, and product contribution. The presentation identifies several leading revenue contributors, including Lisinopril, Doxycycline, Ergocalciferol, Ezetimibe, and Clonazepam, while Metformin, Amoxicillin, Prednisone, Montelukast, and Warfarin appear among the lowest-performing products.
+Reported headline metrics include $10.69K in total revenue, 269K units sold, 200 customers, $269K in customer revenue, $53.4 average revenue per customer, and $762.02bn in total profit. However, these figures contain apparent inconsistencies, particularly the profit value and the relationship between revenue, customer revenue, and average revenue per customer. As a result, the findings should be treated as directional rather than decision-ready until validated against the source data.
+Key Business Insights
+Sales performance appears concentrated among a small group of products, creating opportunities to protect and expand high-performing brands.
+The identified bottom-five products may require pricing, promotion, inventory, or portfolio-review actions.
+Customer-level metrics suggest a need to clarify revenue definitions and assess customer concentration, retention, and profitability.
+Profitability cannot currently support reliable business decisions because the reported profit figure is materially inconsistent with the revenue figures.
+Limitations
+Metrics were transcribed from a presentation and were not independently recalculated.
+The source is a PDF presentation export rather than an editable Power BI .pbix file.
+Metric definitions, currencies, units, time periods, and calculation logic are not fully documented.
+Product rankings and headline figures should not be used for investment, pricing, or portfolio decisions until reconciled.
+Recommended Next Steps
+Reconcile all headline metrics against the original dataset and Power BI calculations.
+Validate the reported profit figure, currency, scale, and aggregation logic.
+Standardize definitions for revenue, customer revenue, units sold, profit, and average revenue per customer.
+Analyze product and customer profitability, not only revenue contribution.
+Investigate the drivers of low-performing products, including demand, pricing, availability, and market conditions.
+Obtain the editable .pbix file or rebuild the model to enable auditability and ongoing reporting.
+Project Files
+NovaMed_Solutions_Power_BI_Capstone.pdf — presentation export.
+PROJECT_NOTES.md — project notes and data-quality observations.
